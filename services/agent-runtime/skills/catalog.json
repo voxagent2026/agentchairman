@@ -1,0 +1,15 @@
+{
+  "total-recall": {
+    "source": "https://github.com/gavdalf/total-recall",
+    "enabled": false,
+    "imported_at": "2026-09-22T12:50:46.219317+00:00"
+  },
+  "tsserver": {
+    "enabled": false
+  },
+  "browser-use": {
+    "source": "https://github.com/browser-use/browser-use.git",
+    "enabled": true,
+    "imported_at": "2026-09-23T05:17:25.702909+00:00"
+  }
+}

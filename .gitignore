@@ -1,0 +1,88 @@
+﻿# ============================================================
+# Agent Chairman — .gitignore
+# Règle n°1 : aucune clé API, aucun secret, aucune donnée locale
+# n'est jamais versionnée (cf. docs/ARCHITECTURE_CODE.md §8).
+# ============================================================
+
+# ---------- Secrets ----------
+# Clés API et configuration locale (jamais dans le dépôt !)
+.env
+**/.env
+*.pem
+*.key
+*.secret
+keys.txt
+
+# ---------- Python ----------
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+**/.venv/
+venv/
+env/
+*.egg-info/
+**/*.egg-info/
+.eggs/
+build/
+dist/
+.eggs/
+
+# ---------- Outils de dev ----------
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ---------- Databases et données locales ----------
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.db
+data/
+**/data/
+conversations/
+**/conversations/
+memory/
+**/memory/
+
+# ---------- Skills installés (contenu utilisateur) ----------
+# Les skills clonés depuis GitHub ou importés contiennent leur propre historique
+services/agent-runtime/skills/total-recall/
+
+# ---------- Agents générés (brouillons d'équipe IA) ----------
+# Brouillons produits par les sessions multi-agents — régénérables à volonté
+services/agent-runtime/agents/
+
+# ---------- Logs ----------
+*.log
+*.log.*
+logs/
+**/logs/
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# ---------- IDE / éditeurs ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+cursor/
+
+# ---------- Node (si une app web/mobile est ajoutée plus tard) ----------
+node_modules/
+npm-debug.log*
+yarn-error.log*
+package-lock.json.bak
+
+# ---------- Fichiers volumineux / artefacts générés ----------
+*.pdf
+!docs/examples/*.pdf
