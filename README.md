@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# Agent Chairman
 
 Agent IA BYOK (Bring Your Own Key), local et cloud, conçu pour évoluer vers une application mobile.
@@ -26,3 +27,7 @@ Vérification : http://127.0.0.1:8778/health
 3. Les skills sont versionnés, testés et soumis à permissions.
 4. L'application mobile communiquera exclusivement avec l'API.
 5. Aucun outil externe ou provider n'est activé par défaut.
+=======
+# agentchairman
+Agent Chairman is a local-first AI agent that runs on Windows with a local web interface, built on a BYOK (Bring Your Own Key) model: you plug in your own LLM provider API keys, and the agent becomes your personal architect and operator of AI systems — able to hold real conversations, manage memory
+>>>>>>> 328087fe774a4541080666107d792171708dc951
